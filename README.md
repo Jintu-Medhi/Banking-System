@@ -1,3 +1,4 @@
+<img width="862" height="608" alt="client_flow_chart" src="https://github.com/user-attachments/assets/1ddaf0f1-ce2e-4536-b49d-5771b627613f" />
 
 
 **CLIENT SIDE**
@@ -5,7 +6,10 @@
 * In client side we provide UI to the user to access the bank services.
 * The **client.cpp** is the main program in client side.
 * The **clientUtils.h** contains all the necessary functions to communicate with server(from establishing TCP connection to sending requests and receiving responses.
+------------------------------------------------------------------------------------------------------------------------------------
 
+
+<img width="1104" height="437" alt="server_flow_chart" src="https://github.com/user-attachments/assets/d538a214-8b33-44b2-a385-667293ec5c74" />
 
 
 **SERVER SIDE**
